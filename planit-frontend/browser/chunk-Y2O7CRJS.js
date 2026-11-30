@@ -1,1 +1,0 @@
-import{q as i,x as s}from"./chunk-A2H6UXED.js";var r=class e{message=s(null);timer=null;show(t){this.timer&&clearTimeout(this.timer),this.message.set({text:t}),this.timer=setTimeout(()=>this.message.set(null),3500)}static \u0275fac=function(o){return new(o||e)};static \u0275prov=i({token:e,factory:e.\u0275fac,providedIn:"root"})};export{r as a};
