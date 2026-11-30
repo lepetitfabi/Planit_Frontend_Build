@@ -1,0 +1,119 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796054529986,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/chunk-2IEBORDE.js",
+        "/chunk-2XQ6CWAJ.js",
+        "/chunk-3HFWT7CH.js",
+        "/chunk-4B4VAM26.js",
+        "/chunk-5MNI4YE6.js",
+        "/chunk-64B2JR23.js",
+        "/chunk-AINLQDVY.js",
+        "/chunk-BJCYT6L6.js",
+        "/chunk-BX6G2RUR.js",
+        "/chunk-EN3U3ZPS.js",
+        "/chunk-G6LX6TS7.js",
+        "/chunk-HOZ4UL3W.js",
+        "/chunk-IKB4DUZC.js",
+        "/chunk-J53ONZUX.js",
+        "/chunk-JHZTDN2I.js",
+        "/chunk-L3ETN6S3.js",
+        "/chunk-LJQGMG5E.js",
+        "/chunk-OGTXHI3H.js",
+        "/chunk-PCEV2TCQ.js",
+        "/chunk-PCUPANT5.js",
+        "/chunk-QDPA52QP.js",
+        "/chunk-S7F3AQLI.js",
+        "/chunk-TP4BHQIL.js",
+        "/chunk-TZU7ZK6N.js",
+        "/chunk-UDUES2IW.js",
+        "/chunk-WUTYDP5G.js",
+        "/index.html",
+        "/main-U5KNJVGI.js",
+        "/manifest.webmanifest",
+        "/polyfills-5CFQRCPP.js",
+        "/styles-5QLN6XQU.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/icons/apple-touch-icon.png",
+        "/icons/icon-192.png",
+        "/icons/icon-512.png",
+        "/icons/icon-maskable-512.png"
+      ],
+      "patterns": [
+        "https:\\/\\/fonts\\.gstatic\\.com\\/.*"
+      ]
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/chunk-2IEBORDE.js": "a2804496923399eaa32f86a78dbace4f5f32a429",
+    "/chunk-2XQ6CWAJ.js": "5181400166327082905a8e4326dc009584f7967b",
+    "/chunk-3HFWT7CH.js": "cd952a59029f923d9ad2e31a11a05495fd7094df",
+    "/chunk-4B4VAM26.js": "05dbbc27dfd728aee1d1bd3c3ff87e45c9ab3a29",
+    "/chunk-5MNI4YE6.js": "fb6098a421315271e805d6fda09185c4e6385bf4",
+    "/chunk-64B2JR23.js": "ed48c021347f3779b427f14d495399f0a89f54c5",
+    "/chunk-AINLQDVY.js": "90512fc248f0dadfa970083f0cbe7ed747460189",
+    "/chunk-BJCYT6L6.js": "5db93812f38cfa04388302e9ba3daa12c4a34c3d",
+    "/chunk-BX6G2RUR.js": "a5b0086f385cbe3450be19c632f2395360f885f6",
+    "/chunk-EN3U3ZPS.js": "4b6d48422d11923f3d655e6ef6ae30c97441be6b",
+    "/chunk-G6LX6TS7.js": "6dc31b2e1867bedc8574ccf831cb07b1eecb9475",
+    "/chunk-HOZ4UL3W.js": "b514890859469bb97f289472c43baeed8780c625",
+    "/chunk-IKB4DUZC.js": "cf3c81904b9b95671884f049e9ac7363bdbff124",
+    "/chunk-J53ONZUX.js": "a2ffbd30770b81b509635b90688390898abc94e1",
+    "/chunk-JHZTDN2I.js": "fb31b7f3686d0408891b7f8557f6d6793da34ae7",
+    "/chunk-L3ETN6S3.js": "9cfdff56d08dfa05ecba3e6291c33d5f89ce5656",
+    "/chunk-LJQGMG5E.js": "cc6dc1c48306f9edb5a9338fa357a644fd5511a6",
+    "/chunk-OGTXHI3H.js": "624007c63c98aae9cc30a081b5ae59770eb9ab78",
+    "/chunk-PCEV2TCQ.js": "ee14334dd7411ee55768da31da54088eac4cbbe6",
+    "/chunk-PCUPANT5.js": "917548412195b78e3968cc6eda15db8067d7dd1a",
+    "/chunk-QDPA52QP.js": "7fcb84d928c65588d497b5bfd3b633ca9b0d091a",
+    "/chunk-S7F3AQLI.js": "1169150617894ca9204eb4cce8e581c4accfdf78",
+    "/chunk-TP4BHQIL.js": "d8d69b284b053a5c84121f760055237e7508d85b",
+    "/chunk-TZU7ZK6N.js": "edefb945c1711e2b83be71f9a10450bf352413ca",
+    "/chunk-UDUES2IW.js": "6db01bcf074a72d33e9ab3e6896c2ad55ea2fd57",
+    "/chunk-WUTYDP5G.js": "33054f11b000935cf8ceb59a6ffea9813171186b",
+    "/icons/apple-touch-icon.png": "c38be404e1a43215e46b54773aba02ff6b7a87c1",
+    "/icons/icon-192.png": "a644629be94becbfa18abc2e425e059c8b5ba306",
+    "/icons/icon-512.png": "a39e2fe884316a23e891e9a781b3ec616727249f",
+    "/icons/icon-maskable-512.png": "5a1a69794d24d1ca36ec4740de1404ba02889e4a",
+    "/index.html": "6a0e1590ed47eae768d47c567c558c9d100750ee",
+    "/main-U5KNJVGI.js": "009676080ee986acc099deebc86736267cce2cd2",
+    "/manifest.webmanifest": "6f93d7e60445d4f90a4350f8b93ff7a293b47428",
+    "/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/styles-5QLN6XQU.css": "bc8ffd4bf134a796fae2e3f2b3caad58b125f1f3"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/api\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
