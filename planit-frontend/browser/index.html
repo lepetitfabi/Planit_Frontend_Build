@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Planit</title>
+    <base href="/"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+    <meta name="theme-color" content="#f3f4f7"/>
+    <link rel="manifest" href="manifest.webmanifest"/>
+    <link rel="icon" type="image/png" href="icons/icon-192.png"/>
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png"/>
+    <meta name="mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-title" content="Planit"/>
+    <!--
+      Content-Security-Policy: nur Ressourcen vom eigenen Server, keine Drittanbieter (Fonts sind selbst gehostet).
+      'unsafe-inline' bei style-src ist nötig, weil Angular Komponenten-Styles als <style> einfügt; Skripte bleiben streng.
+      Auf dem Server zusätzlich als HTTP-Header setzen (dann wirkt auch frame-ancestors), siehe README.
+    -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"/>
+    <meta name="referrer" content="same-origin"/>
+  <link rel="stylesheet" href="styles-UCYQJE7T.css"></head>
+  <body>
+    <app-root></app-root>
+  <link rel="modulepreload" href="chunk-U6HOXML4.js"><link rel="modulepreload" href="chunk-UDLZGJJI.js"><link rel="modulepreload" href="chunk-U5ZKEYYY.js"><link rel="modulepreload" href="chunk-OMP3Q2FC.js"><link rel="modulepreload" href="chunk-NYA46RBR.js"><link rel="modulepreload" href="chunk-5BKFSP2V.js"><link rel="modulepreload" href="chunk-UV75YIVY.js"><link rel="modulepreload" href="chunk-GAUNIXHX.js"><link rel="modulepreload" href="chunk-IPIDI24L.js"><link rel="modulepreload" href="chunk-23GME2PB.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-JWVSARQL.js" type="module"></script></body>
+</html>
